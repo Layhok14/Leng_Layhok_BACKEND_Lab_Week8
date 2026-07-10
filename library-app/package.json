@@ -1,0 +1,19 @@
+{
+  "name": "library-app",
+  "version": "1.0.0",
+  "description": "Library Management System - Week 08 Practice",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.6",
+    "sequelize": "^6.37.8"
+  }
+}
